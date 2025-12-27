@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Music Player</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  height: 100vh;
+  background: #121212;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+.player {
+  width: 320px;
+  background: #181818;
+  padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+.cover {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+h3 {
+  margin: 8px 0 4px;
+}
+p {
+  margin: 0 0 15px;
+  color: #b3b3b3;
+  font-size: 14px;
+}
+audio {
+  width: 100%;
+  margin-top: 10px;
+}
+audio::-webkit-media-controls-panel {
+  background-color: #1db954;
+}
+</style>
+</head>
+<body>
+<div class="player">
+  <img src="cover.jpg" class="cover" alt="Song Cover">
+  <h3>O Maara</h3>
+  <p>A.R.Rahman</p>
+  <audio controls>
+    <source src="song.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+</body>
+</html>
